@@ -153,7 +153,7 @@ def run_file_agent(instructions: str, working_dir:str):
                         continue
             
             call = json.loads(clean)
-            tool, inp = call["tools"], call["input"]
+            tool, inp = call["tool"], call["input"]
             print(f"[Step {step+1}] {tool}({inp[:60]!r})")
             
             result = TOOLS[tool](inp)
